@@ -1,4 +1,4 @@
-# Java 08: Modelimi Struktural i Sistemit
+# Modelimi Struktural i Sistemit
 
 
 ## 1. Identifikimi i Klasave (Noun Extraction)
